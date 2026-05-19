@@ -1,0 +1,18 @@
+{
+  "experiment_id": "ollama_local_test",
+  "version": "0.1.0",
+  "created_at": "2026-05-18T07:26:58.770083",
+  "num_samples": 4,
+  "total_tokens": 2559,
+  "total_cost_usd": 0.0,
+  "models_used": [
+    "qwen2.5-coder"
+  ],
+  "task_types": [
+    "refactoring",
+    "bug_fix"
+  ],
+  "repositories": [
+    "requests"
+  ]
+}

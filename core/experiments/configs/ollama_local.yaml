@@ -1,0 +1,24 @@
+experiment_id: "ollama_local_test"
+description: "Testing with local Ollama models - FREE!"
+
+repositories:
+  - "https://github.com/psf/requests"
+
+max_repos: 1
+tasks_per_repo: 5  # As many as you want - it's free!
+
+task_types:
+  - "bug_fix"
+  - "refactoring"
+
+model_provider: "ollama"  # Changed to ollama
+model_name: "qwen2.5-coder"  # or llama3.1, codellama, etc.
+temperature: 0.7
+max_tokens: 4096
+
+max_turns: 10
+timeout_seconds: 300
+
+output_dir: "./datasets"
+export_formats:
+  - "jsonl"

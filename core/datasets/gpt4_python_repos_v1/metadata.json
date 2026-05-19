@@ -1,0 +1,19 @@
+{
+  "experiment_id": "gpt4_python_repos_v1",
+  "version": "0.1.0",
+  "created_at": "2026-05-17T06:11:27.671193",
+  "num_samples": 3,
+  "total_tokens": 0,
+  "total_cost_usd": 0.0,
+  "models_used": [
+    "gpt-4-turbo-preview"
+  ],
+  "task_types": [
+    "bug_fix",
+    "debugging",
+    "refactoring"
+  ],
+  "repositories": [
+    "HierarchicalBiLSTMProject"
+  ]
+}
